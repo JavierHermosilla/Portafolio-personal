@@ -9,7 +9,7 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section id="skills" tabIndex={-1} className="mb-16 scroll-mt-24 sm:mb-20" aria-labelledby="skills-title">
+    <section id="skills" className="mb-16 scroll-mt-24 sm:mb-20" aria-labelledby="skills-title">
       <h2 id="skills-title" className="mb-6 text-3xl font-bold text-white">Mi stack de desarrollo</h2>
       <dl className="grid gap-x-8 gap-y-6 py-2 sm:grid-cols-2">
         {skills.map(({ area, tools }) => (
