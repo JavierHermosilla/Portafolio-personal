@@ -1,14 +1,7 @@
 import type { MetadataRoute } from "next";
-
-const siteUrl = "https://portafolio-personal-zeta-mauve.vercel.app";
+import { siteUrl } from "@/data/perfil";
+import { hendaFlux } from "@/data/proyectos";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: siteUrl,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-  ];
+  return ["/", hendaFlux.caso].map((path) => ({ url: new URL(path, siteUrl).href }));
 }

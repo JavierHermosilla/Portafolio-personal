@@ -1,62 +1,30 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { cargo, descripcion, nombre, siteUrl } from "@/data/perfil";
 import "./globals.css";
 
-const siteUrl = "https://portafolio-personal-zeta-mauve.vercel.app";
-const title =
-  "Javier Hermosilla | Desarrollador Full Stack / Backend Junior";
-const description =
-  "Portafolio de Javier Hermosilla, egresado de Ingeniería en Informática y desarrollador Full Stack / Backend Junior especializado en aplicaciones web y APIs.";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const title = `${nombre} | ${cargo}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
-  description,
-  alternates: {
-    canonical: "/",
-  },
+  description: descripcion,
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "es_CL",
     url: "/",
-    siteName: "Portafolio de Javier Hermosilla",
+    siteName: `Portafolio de ${nombre}`,
     title,
-    description,
+    description: descripcion,
   },
-  twitter: {
-    card: "summary",
-    title,
-    description,
-  },
-  icons: {
-    icon: "/jh-icon.png",
-    shortcut: "/jh-icon.png",
-    apple: "/jh-icon.png",
-  },
+  twitter: { card: "summary_large_image", title, description: descripcion, images: "/opengraph-image" },
+  icons: { icon: "/jh-icon.png", apple: "/jh-icon.png" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="es-CL">
+      <body className="bg-slate-950 font-sans text-slate-200 antialiased selection:bg-blue-500/30">{children}</body>
     </html>
   );
 }

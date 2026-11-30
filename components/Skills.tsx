@@ -1,30 +1,25 @@
 const skills = [
-  "APIs REST",
-  "Arquitectura por capas",
-  "Validación de datos",
-  "Git y GitHub",
-  "Metodologías ágiles",
+  { area: "Lenguajes y frontend", tools: "JavaScript, TypeScript, SQL, Python, React, Next.js, HTML y CSS." },
+  { area: "Backend y seguridad", tools: "Node.js, Express.js, APIs REST, JWT, Zod y Supabase Auth. Autenticación, permisos por rol y sesiones." },
+  { area: "Datos", tools: "PostgreSQL, MongoDB y migraciones con Supabase CLI." },
+  { area: "Pruebas y entrega", tools: "Vitest, Postman, Git, GitHub, Vercel y Resend." },
 ];
 
 export default function Skills() {
   return (
-    <section id="skills" className="mb-24 scroll-mt-24" aria-labelledby="skills-title">
-      <div className="mb-8 flex items-center gap-4">
-        <h2 id="skills-title" className="text-3xl font-bold text-white">
-          Habilidades
-        </h2>
-        <div className="h-px flex-1 bg-slate-800" aria-hidden="true" />
-      </div>
-      <ul className="flex flex-wrap justify-center gap-3 border-y border-slate-800 py-6 md:justify-start">
-        {skills.map((skill) => (
-          <li
-            key={skill}
-            className="rounded border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-bold uppercase tracking-widest text-slate-300"
-          >
-            {skill}
-          </li>
+    <section id="skills" tabIndex={-1} className="mb-16 scroll-mt-24 sm:mb-20" aria-labelledby="skills-title">
+      <h2 id="skills-title" className="mb-6 text-3xl font-bold text-white">Habilidades técnicas</h2>
+      <dl className="grid gap-x-8 gap-y-5 border-y border-slate-800 py-6 sm:grid-cols-2">
+        {skills.map(({ area, tools }) => (
+          <div key={area}>
+            <dt className="mb-1 font-semibold text-white">{area}</dt>
+            <dd className="text-sm leading-relaxed text-slate-300">{tools}</dd>
+          </div>
         ))}
-      </ul>
+      </dl>
+      <p className="mt-5 max-w-3xl text-sm leading-relaxed text-slate-300">
+        Uso Codex para analizar código, explorar implementaciones y resolver problemas. Reviso los cambios, ejecuto las pruebas y tomo las decisiones técnicas.
+      </p>
     </section>
   );
 }
