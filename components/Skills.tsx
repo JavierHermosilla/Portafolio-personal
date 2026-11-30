@@ -18,7 +18,7 @@ export default function Skills() {
         ))}
       </dl>
       <p className="mt-5 max-w-3xl text-sm leading-relaxed text-slate-300">
-        Uso Codex para analizar código, explorar implementaciones y resolver problemas. Reviso los cambios, ejecuto las pruebas y tomo las decisiones técnicas.
+        Cuando programo, me apoyo en herramientas de IA para entender código, probar una idea o encontrar dónde falla algo. Después reviso y pruebo los cambios.
       </p>
     </section>
   );

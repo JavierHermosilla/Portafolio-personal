@@ -35,7 +35,7 @@ const architecture = [
   },
   {
     title: "Pruebas y revisión",
-    text: "Escribí pruebas con Vitest para la lógica de carrito, stock por peso, cálculos de cobro y suscripciones. Usé Codex para explorar y revisar implementaciones. Conservé la responsabilidad sobre las decisiones y la validación de los cambios.",
+    text: "Escribí pruebas con Vitest para la lógica de carrito, stock por peso, cálculos de cobro y suscripciones. También me apoyé en la IA para revisar el código y buscar soluciones cuando algo fallaba. Probé los cambios antes de incorporarlos.",
   },
 ];
 
