@@ -6,7 +6,7 @@ import { Menu, X } from "lucide-react";
 const links = [
   { label: "Proyectos", href: "#proyectos" },
   { label: "Experiencia", href: "#experiencia" },
-  { label: "Habilidades", href: "#skills" },
+  { label: "Tecnologías", href: "#skills" },
   { label: "Formación", href: "#formacion" },
   { label: "Contacto", href: "#contacto" },
 ];

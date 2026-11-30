@@ -1,14 +1,14 @@
 const skills = [
-  { area: "Lenguajes y frontend", tools: "JavaScript, TypeScript, SQL, Python, React, Next.js, HTML y CSS." },
-  { area: "Backend y seguridad", tools: "Node.js, Express.js, APIs REST, JWT, Zod y Supabase Auth. Autenticación, permisos por rol y sesiones." },
-  { area: "Datos", tools: "PostgreSQL, MongoDB y migraciones con Supabase CLI." },
-  { area: "Pruebas y entrega", tools: "Vitest, Postman, Git, GitHub, Vercel y Resend." },
+  { area: "Lenguajes y desarrollo web", tools: "JavaScript, TypeScript, SQL, Python, React, Next.js, HTML y CSS." },
+  { area: "APIs y autenticación", tools: "Node.js, Express.js, APIs REST, JWT, Zod y Supabase Auth. Autenticación, permisos por rol y sesiones." },
+  { area: "Bases de datos", tools: "PostgreSQL, MongoDB y migraciones con Supabase CLI." },
+  { area: "Pruebas y herramientas", tools: "Vitest, Postman, Git, GitHub, Vercel y Resend." },
 ];
 
 export default function Skills() {
   return (
     <section id="skills" tabIndex={-1} className="mb-16 scroll-mt-24 sm:mb-20" aria-labelledby="skills-title">
-      <h2 id="skills-title" className="mb-6 text-3xl font-bold text-white">Habilidades técnicas</h2>
+      <h2 id="skills-title" className="mb-6 text-3xl font-bold text-white">Tecnologías que uso</h2>
       <dl className="grid gap-x-8 gap-y-5 border-y border-slate-800 py-6 sm:grid-cols-2">
         {skills.map(({ area, tools }) => (
           <div key={area}>
